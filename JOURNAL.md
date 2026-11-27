@@ -82,3 +82,15 @@ So today I made the airfoil for Eagle and i used NASA's student airfoil sim to g
 ![CAD V1:](/JournalAssets/CADV1.png)
 
 **Total Time spent: 1 hour**
+
+# November 20: Got started on the body (CAD)
+
+So today I got started on the body of the Eagle and I used the MQ-9s images as refrence.
+
+[CAD link - OnShape](https://cad.onshape.com/documents/8e8319e4d44068dc689d501a/w/d92d558a5336516146a8f0f4/e/517f636c0587a95db94c7d9f?renderMode=0&uiState=6afba33886bf7b6f8f327b79)
+
+[NASA's Airfoil Sim](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/foilsimstudent/)
+
+![CAD V1:](/JournalAssets/CAD-body.png)
+
+**Total Time spent: 1 hour 20 minutes**
